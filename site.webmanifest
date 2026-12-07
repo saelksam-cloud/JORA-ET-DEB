@@ -1,15 +1,25 @@
 {
   "name": "Moderne Isolation",
   "short_name": "Moderne Isolation",
-  "description": "Isolation thermique et rénovation BTP dans les Bouches-du-Rhône.",
+  "description": "Rénovation intérieure et second œuvre dans les Bouches-du-Rhône.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
-  "theme_color": "#A31E2B",
+  "theme_color": "#1C2B3A",
   "lang": "fr",
   "icons": [
     {
-      "src": "images/apple-touch-icon.png",
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
     }
